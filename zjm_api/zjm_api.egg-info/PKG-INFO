@@ -1,0 +1,32 @@
+Metadata-Version: 2.4
+Name: zjm_api
+Version: 1.0.0
+Summary: Zalo Api New
+Home-page: 
+Author: Luong Minh Hoang
+Author-email: 
+Maintainer: Akai
+Maintainer-email: 0345982534
+License: Copyright (c) Minh Hoang 2026
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/plain
+Requires-Dist: requests
+Requires-Dist: aiohttp
+Requires-Dist: websockets
+Requires-Dist: pycryptodome
+Requires-Dist: attrs
+Requires-Dist: munch
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+Zalo Api New - unofficial Zalo automation library for Python. Merged from 4 previous generations (zlapi, zjr_api, rjp_api, jzm_api) into a single, maximally feature-complete client with no artificial throttling/backpressure limits.

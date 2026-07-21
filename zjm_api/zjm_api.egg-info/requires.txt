@@ -1,0 +1,6 @@
+requests
+aiohttp
+websockets
+pycryptodome
+attrs
+munch
